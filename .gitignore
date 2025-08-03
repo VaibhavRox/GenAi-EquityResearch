@@ -1,0 +1,4 @@
+.env
+faiss_store_openai.pkl
+notebooks/faiss_tutorial.ipynb
+notebooks/vector_index.pkl
